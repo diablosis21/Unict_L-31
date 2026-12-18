@@ -9,7 +9,7 @@ Raccolta di appunti, esercizi e progetti svolti durante il corso di laurea trien
 | Cartella | Materia | Linguaggio / Tecnologia |
 | :--- | :--- | :--- |
 | [`Programmazione I`](./Programmazione%20I) | Programmazione I | C |
-| [`Programmazione 2`](./Programmazione%202) | Programmazione 2 | C++ |
+| [`Programmazione II`](./Programmazione%20II) | Programmazione II | C++ |
 | [`Interazione e Multimedia`](./Interazione%20e%20Multimedia) | Interazione e Multimedia (IEM) | Processing |
 | [`Base di Dati`](./Base%20di%20Dati) | Base di Dati | SQL (MySQL Workbench) |
 | [`Sistemi Operativi`](./Sistemi%20Operativi) | Sistemi Operativi | C |
