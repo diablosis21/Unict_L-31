@@ -4,8 +4,6 @@ Raccolta di appunti, esercizi e progetti svolti durante il corso di laurea trien
 
 ## Materie
 
-## Materie
-
 | Cartella | Materia | Linguaggio / Tecnologia |
 | :--- | :--- | :--- |
 | [`Programmazione I`](./Programmazione%20I) | Programmazione I | C |
@@ -16,3 +14,7 @@ Raccolta di appunti, esercizi e progetti svolti durante il corso di laurea trien
 
 ## Note
 Ogni cartella corrisponde a una singola materia e contiene il relativo materiale di studio e codice sorgente.
+
+## Disclaimer
+> Il materiale presente in questa repository (appunti, esercizi e codice sorgente) è condiviso esclusivamente a scopo di studio e approfondimento. **Non sostituisce in alcun modo** le lezioni, il materiale ufficiale fornito dai docenti o i libri di testo consigliati.
+
